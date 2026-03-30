@@ -1,0 +1,11 @@
+{
+  "name": "dharmaro",
+  "private": true,
+  "packageManager": "pnpm@10.6.0",
+  "scripts": {
+    "dev:web": "pnpm --filter @dharmaro/web dev",
+    "dev:admin": "pnpm --filter @dharmaro/admin dev",
+    "dev:server": "pnpm --filter @dharmaro/server dev",
+    "build": "pnpm -r build"
+  }
+}
